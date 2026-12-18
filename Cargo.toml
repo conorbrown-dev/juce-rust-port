@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ferrite_core",
+    "crates/ferrite_audio_basics",
+    "crates/ferrite_audio_processors",
+#DSP
+    "crates/ferrite_vst3",
+    "crates/ferrite",
+    "examples/gain",
+#EA
+    "xtask",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/conorbrown-dev/ferrite-audio"
+rust-version = "1.80"
+
+[workspace.dependencies]
+ferrite_core = { path = "crates/ferrite_core" }
+ferrite_audio_basics = { path = "crates/ferrite_audio_basics" }
+ferrite_audio_processors = { path = "crates/ferrite_audio_processors" }
+ferrite_dsp = { path = "crates/ferrite_dsp" }
+ferrite_vst3 = { path = "crates/ferrite_vst3" }
+ferrite = { path = "crates/ferrite" }
+vst3 = "0.3.0"
+rustfft = "6"
+hound = "3.5"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "unwind"

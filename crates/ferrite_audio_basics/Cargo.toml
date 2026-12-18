@@ -1,0 +1,10 @@
+[package]
+name = "ferrite_audio_basics"
+description = "Audio buffers, channel sets, MIDI and playhead info (port of juce_audio_basics pieces)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ferrite_core.workspace = true

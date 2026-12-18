@@ -1,0 +1,9 @@
+[package]
+name = "ferrite_core"
+description = "Core maths, ranges, smoothing and state trees (port of juce_core pieces)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

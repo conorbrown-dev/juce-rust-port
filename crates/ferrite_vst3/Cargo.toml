@@ -1,0 +1,13 @@
+[package]
+name = "ferrite_vst3"
+description = "VST3 wrapper for Ferrite AudioProcessors (port of juce_audio_plugin_client's VST3 wrapper)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ferrite_core.workspace = true
+ferrite_audio_basics.workspace = true
+ferrite_audio_processors.workspace = true
+vst3.workspace = true

@@ -1,0 +1,11 @@
+[package]
+name = "ferrite_audio_processors"
+description = "AudioProcessor, parameters and AudioProcessorValueTreeState (port of juce_audio_processors pieces)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ferrite_core.workspace = true
+ferrite_audio_basics.workspace = true

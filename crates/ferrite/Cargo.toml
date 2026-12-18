@@ -1,0 +1,13 @@
+[package]
+name = "ferrite"
+description = "A Rust port of the parts of JUCE an amp sim needs, with VST3 output"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ferrite_core.workspace = true
+ferrite_audio_basics.workspace = true
+ferrite_audio_processors.workspace = true
+ferrite_vst3.workspace = true
