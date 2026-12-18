@@ -26,6 +26,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "ferrite_amp_demo"
+version = "0.1.0"
+dependencies = [
+ "ferrite",
+]
+
+[[package]]
 name = "ferrite_audio_basics"
 version = "0.1.0"
 dependencies = [

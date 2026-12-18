@@ -8,7 +8,7 @@ members = [
     "crates/ferrite_vst3",
     "crates/ferrite",
     "examples/gain",
-#EA
+    "examples/amp_demo",
     "xtask",
 ]
 

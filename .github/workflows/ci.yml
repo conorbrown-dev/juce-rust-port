@@ -21,11 +21,13 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - name: Test
         run: cargo test --workspace
-      - name: Bundle the gain example
-        run: cargo xtask bundle ferrite_gain --release --name "Ferrite Gain"
+      - name: Bundle the examples
+        run: |
+          cargo xtask bundle ferrite_gain --release --name "Ferrite Gain"
+          cargo xtask bundle ferrite_amp_demo --release --name "Ferrite Amp Demo"
       - uses: actions/upload-artifact@v4
         with:
-          name: ferrite-gain-${{ matrix.os }}
+          name: ferrite-plugins-${{ matrix.os }}
           path: target/bundled/
 
   validate:
@@ -36,7 +38,9 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Bundle
-        run: cargo xtask bundle ferrite_gain --release --name "Ferrite Gain"
+        run: |
+          cargo xtask bundle ferrite_gain --release --name "Ferrite Gain"
+          cargo xtask bundle ferrite_amp_demo --release --name "Ferrite Amp Demo"
       - name: Install the SDK's Linux build dependencies
         run: |
           sudo apt-get update
@@ -50,4 +54,6 @@ jobs:
             -DSMTG_ENABLE_VST3_PLUGIN_EXAMPLES=OFF -DSMTG_ENABLE_VSTGUI_SUPPORT=OFF
           cmake --build ../vst3build --target validator --config Release -j 4
       - name: Validate
-        run: ../vst3build/bin/Release/validator "target/bundled/Ferrite Gain.vst3"
+        run: |
+          ../vst3build/bin/Release/validator "target/bundled/Ferrite Gain.vst3"
+          ../vst3build/bin/Release/validator "target/bundled/Ferrite Amp Demo.vst3"
