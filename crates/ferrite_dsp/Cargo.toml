@@ -1,0 +1,13 @@
+[package]
+name = "ferrite_dsp"
+description = "DSP building blocks for plugins: filters, oversampling, convolution, dynamics (port of juce_dsp pieces)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ferrite_core.workspace = true
+ferrite_audio_basics.workspace = true
+realfft.workspace = true
+hound.workspace = true

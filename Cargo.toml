@@ -4,7 +4,7 @@ members = [
     "crates/ferrite_core",
     "crates/ferrite_audio_basics",
     "crates/ferrite_audio_processors",
-#DSP
+    "crates/ferrite_dsp",
     "crates/ferrite_vst3",
     "crates/ferrite",
     "examples/gain",
@@ -27,7 +27,7 @@ ferrite_dsp = { path = "crates/ferrite_dsp" }
 ferrite_vst3 = { path = "crates/ferrite_vst3" }
 ferrite = { path = "crates/ferrite" }
 vst3 = "0.3.0"
-rustfft = "6"
+realfft = "3"
 hound = "3.5"
 
 [profile.release]

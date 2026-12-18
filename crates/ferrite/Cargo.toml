@@ -11,3 +11,4 @@ ferrite_core.workspace = true
 ferrite_audio_basics.workspace = true
 ferrite_audio_processors.workspace = true
 ferrite_vst3.workspace = true
+ferrite_dsp.workspace = true

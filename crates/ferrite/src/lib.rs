@@ -8,6 +8,7 @@
 pub use ferrite_audio_basics as audio_basics;
 pub use ferrite_audio_processors as audio_processors;
 pub use ferrite_core as core;
+pub use ferrite_dsp as dsp;
 pub use ferrite_vst3 as vst3;
 pub use ferrite_vst3::export_vst3;
 
@@ -20,4 +21,5 @@ pub mod prelude {
     pub use ferrite_core::{
         jlimit, jmap, Decibels, Float, Linear, Multiplicative, NormalisableRange, ScopedNoDenormals, SmoothedValue, ValueTree, Var,
     };
+    pub use ferrite_dsp::{AudioBlock, ProcessSpec};
 }
